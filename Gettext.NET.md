@@ -1,5 +1,3 @@
-# Gettext.NET
-
 - Quick start guide (see below)
 - [[Using in WinForms|using-in-winforms]]
 - [[Useful links|useful-links]]
