@@ -35,7 +35,7 @@ Extract messages to PO template file from your *.cs source code using Xgettext.N
 
 Create or update PO translation files using any PO editor (i.e. [POEdit](http://www.poedit.net)) and then translate messages.
 
-![](https://d33wubrfki0l68.cloudfront.net/7e2ecc970174037e81d597dae3f07822a1f3925e/4ae59/images/screenshots/screenshot-splash.png)
+[[images/poedit-screenshot-splash.png]]
 
 ## 4. Compile
 Build resources satellite assemblies from PO files using Msgfmt.NET utility
@@ -48,5 +48,5 @@ Build resources satellite assemblies from PO files using Msgfmt.NET utility
 
 ## 5. Run application
 
-
+[[images/gettextnet-console01.png]]
 
