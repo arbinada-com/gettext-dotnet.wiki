@@ -1,10 +1,4 @@
-- Quick start guide (see below)
-- [[Using in WinForms|using-in-winforms]]
-- [[Useful links|useful-links]]
-
-# Gettext.NET quick start
-
-## 1. In C# code
+# 1. Add to project
 
 Add reference to GNU.Gettext.dll assembly in your project.
 
@@ -21,7 +15,7 @@ Add reference to GNU.Gettext.dll assembly in your project.
 
 
 
-## 2. Extract messages
+# 2. Extract messages
 
 Extract messages to PO template file from your *.cs source code using Xgettext.NET utility
 
@@ -31,13 +25,13 @@ Extract messages to PO template file from your *.cs source code using Xgettext.N
     # Windows
     GNU.Gettext.Xgettext.exe" -D .\ --recursive -o .\po\Messages.pot
 
-## 3. Translate messages
+# 3. Translate messages
 
 Create or update PO translation files using any PO editor (i.e. [POEdit](http://www.poedit.net)) and then translate messages.
 
 [[images/poedit-screenshot-splash.png]]
 
-## 4. Compile
+# 4. Compile
 Build resources satellite assemblies from PO files using Msgfmt.NET utility
 
     # From PO directory
@@ -46,7 +40,7 @@ Build resources satellite assemblies from PO files using Msgfmt.NET utility
     # Windows
     GNU.Gettext.Msgfmt.exe -l fr-FR -d ..\bin\Debug -r Examples.Hello.Messages -L ..\..\Bin/Debug fr.po
 
-## 5. Run application
+# 5. Run application
 
 [[images/gettextnet-console01.png]]
 
