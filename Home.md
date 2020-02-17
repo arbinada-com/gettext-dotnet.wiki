@@ -1,3 +1,3 @@
 - [[Quick start guide|Quick-start-guide]]
-- [[Using in WinForms|using-in-winforms]]
+- [[Using Gettex.NET in WinForms|Using-in-WinForms]]
 - [[Useful links|useful-links]]
