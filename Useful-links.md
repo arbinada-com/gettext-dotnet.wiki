@@ -1,0 +1,3 @@
+- [GNU gettext manuals](http://www.gnu.org/software/gettext/manual/)
+- [Plural forms expressions for all languages](http://translate.sourceforge.net/wiki/l10n/pluralforms)
+- [PoEdit - free PO editor for Windows, Mac and Linux](http://www.poedit.net)
